@@ -1,4 +1,4 @@
-// Robert Mensah, 22454304, Question 4
+// Name: Robert Mensah | ID: 22454304 | Q4
 
 public class SmsNotification extends Notification implements Schedulable {
     public SmsNotification(String recipient, String message) {

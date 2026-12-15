@@ -1,4 +1,4 @@
-// Robert Mensah, 22454304, Question 3
+// Name: Robert Mensah | ID: 22454304 | Q3
 
 public class Intern extends Employee {
     public Intern(String name, String staffId) {

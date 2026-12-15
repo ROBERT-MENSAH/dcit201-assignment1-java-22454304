@@ -1,4 +1,4 @@
-// Robert Mensah, 22454304, Question 2
+// Name: Robert Mensah | ID: 22454304 | Q2
 
 public class IntercityBus extends Vehicle {
     private final String company;

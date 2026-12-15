@@ -44,10 +44,15 @@ Invalid deposit: false
 Wrong-PIN withdrawal: false
 Successful withdrawal: true
 Successful transfer: true
+Transfer to null: false
+Transfer to same wallet: false
 Withdrawal over balance: false
 Withdrawal breaking daily limit: false
 PIN change: true
+Wrong old PIN: false
+Invalid new PIN: false
 Invalid phone caught: Phone number must be 10 digits starting with 0
+Invalid PIN caught: PIN must be exactly 4 digits
 Ama Mensah (024****4567): GHS 6700.00
 Kojo Mensah (020****6543): GHS 500.00
 ```
@@ -136,4 +141,4 @@ NotificationAttempt.java:5: error: Notification is abstract; cannot be instantia
 
 ## AI statement
 
-I used GitHub Copilot through the Copilot SDK in VS Code to explain the Java requirements, generate the source code and test programs, and verify compilation and output. I reviewed and ran the generated work.
+I used GitHub Copilot in VS Code to help explain Java features, review compiler errors and edit this assignment. I reviewed the files and ran all four test programs.

@@ -1,4 +1,4 @@
-// Robert Mensah, 22454304, Question 1
+// Name: Robert Mensah | ID: 22454304 | Q1
 
 import java.util.Locale;
 
@@ -12,10 +12,10 @@ public class MoMoWallet {
     public static final double DAILY_LIMIT = 5000.0;
 
     public MoMoWallet(String ownerName, String phoneNumber, String pin) {
-        if (!phoneNumber.matches("0\\d{9}")) {
+        if (phoneNumber == null || !phoneNumber.matches("0\\d{9}")) {
             throw new IllegalArgumentException("Phone number must be 10 digits starting with 0");
         }
-        if (!pin.matches("\\d{4}")) {
+        if (pin == null || !pin.matches("\\d{4}")) {
             throw new IllegalArgumentException("PIN must be exactly 4 digits");
         }
         this.ownerName = ownerName;
